@@ -17,7 +17,7 @@ Terraform used the selected providers to generate the following execution plan. 
 
 Terraform will perform the following actions:
 
-  # aws_s3_bucket.b will be destroyed
+`  # aws_s3_bucket.b will be destroyed`
 
 $ terraform import aws_instance.example i-08e5aea2e5cc1e621
 aws_instance.example: Importing from ID "i-08e5aea2e5cc1e621"...
